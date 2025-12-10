@@ -1,0 +1,107 @@
+/* ============================
+   폰트
+============================ */
+@font-face {
+    font-family: 'Paperlogy';
+    font-weight: 100;
+    src: url('../fonts/Paperlogy_1Thin.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Paperlogy';
+    font-weight: 300;
+    src: url('../fonts/Paperlogy_3Light.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Paperlogy';
+    font-weight: 400;
+    src: url('../fonts/Paperlogy_4Regular.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Paperlogy';
+    font-weight: 500;
+    src: url('../fonts/Paperlogy_5Medium.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Paperlogy';
+    font-weight: 600;
+    src: url('../fonts/Paperlogy_6SemiBold.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Paperlogy';
+    font-weight: 700;
+    src: url('../fonts/Paperlogy_7Bold.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Paperlogy';
+    font-weight: 800;
+    src: url('../fonts/Paperlogy_8ExtraBold.ttf') format('truetype');
+}
+
+body {
+    background-color: #E2EBFF;
+    font-family: 'Paperlogy', sans-serif;
+}
+
+.cart-title {
+    text-align: center;
+    font-size: 32px;
+    font-weight: 800;
+    margin-bottom: 30px;
+}
+
+.cart-container {
+    width: 60%;
+    margin: 40px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+.cart-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.item-img {
+    width: 90px;
+    border-radius: 8px;
+}
+
+.item-info h3 {
+    margin: 0;
+    font-size: 18px;
+}
+
+.delete-btn {
+    margin-left: auto;
+    font-size: 20px;
+    color: red;
+    text-decoration: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.continue-btn {
+    display: block;
+    margin-top: 25px;
+    text-align: center;
+    color: #004099;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+/* 🔹 장바구니 비어있을 때 문구 */
+.empty-cart {
+    text-align: center;
+    font-size: 18px;
+    color: #444;
+    padding: 40px 0;
+    font-weight: 600;
+}

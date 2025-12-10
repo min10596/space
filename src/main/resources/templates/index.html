@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>The Space</title>
+    <link rel="stylesheet" th:href="@{/css/shop.css}">
+</head>
+
+<body>
+
+<!-- ▷ 헤더 영역 -->
+<header class="header">
+
+    <div class="header-inner">
+
+        <!-- 좌측 공간 (비워둠) -->
+        <div class="header-left"></div>
+
+        <!-- 중앙 로고 -->
+        <div class="logo-box">
+            <img src="/images/logo.png" class="logo-img">
+            <span class="logo-text">The Space</span>
+        </div>
+
+        <!-- 우측 로그인/회원가입/장바구니 -->
+        <div class="header-right">
+
+            <!-- ▷ 로그인 안 한 상태 -->
+            <div th:if="${loginName == null}" class="header-auth">
+                <a href="/login" class="login-link">
+                    <img src="/images/login.png" alt="로그인">
+                </a>
+                <a href="/signup" class="join-link">
+                    <img src="/images/join.png" alt="회원가입">
+                </a>
+            </div>
+
+            <!-- ▷ 로그인 한 상태 -->
+            <div th:if="${loginName != null}" class="user-menu">
+                <span class="user-name" th:text="${loginName} + '님'">사용자님</span>
+                <a href="/logout" class="logout-link">로그아웃</a>
+            </div>
+
+            <!-- ▷ 장바구니 아이콘 + 미리보기 -->
+            <div class="header-cart">
+                <div class="cart-wrapper">
+                    <a href="/cart" class="cart-icon-link">
+                        <img src="/images/cart.png" class="cart-header-icon">
+                        <span class="cart-count" th:text="${cartCount}">0</span>
+                    </a>
+
+                </div>
+            </div>
+
+        </div> <!-- header-right end -->
+
+    </div> <!-- header-inner end -->
+
+
+    <!-- ▷ 상단 카테고리 메뉴 -->
+    <nav class="nav-menu">
+        <a href="#">아우터</a>
+        <a href="#">원피스</a>
+        <a href="#">니트</a>
+        <a href="#">티셔츠</a>
+        <a href="#">블라우스</a>
+        <a href="#">스커트</a>
+        <a href="#">팬츠</a>
+        <a href="#">언더웨어</a>
+        <a href="#">악세/잡화</a>
+        <a href="#">전체 메뉴</a>
+    </nav>
+</header>
+
+
+
+<!-- ▷ 메인 배너 -->
+<section class="main-banner">
+    <img src="/images/banner.png" class="banner-img">
+</section>
+
+
+
+<!-- ▷ 상품 리스트 영역 -->
+<section class="product-section">
+
+    <div class="product">
+        <img src="/images/item1.png">
+
+        <div class="product-title-row">
+            <div class="p-title">숏코트</div>
+            <img src="/images/cart.png" class="cart-icon-small" onclick="addToCart('item1')">
+        </div>
+
+        <div class="p-price">62,800원</div>
+        <p class="p-desc">여성 카라넥 클래식 숏코트</p>
+    </div>
+
+    <div class="product">
+        <img src="/images/item2.png">
+
+        <div class="product-title-row">
+            <div class="p-title">무스탕 조끼</div>
+            <img src="/images/cart.png" class="cart-icon-small" onclick="addToCart('item2')">
+        </div>
+
+        <div class="p-price">54,000원</div>
+        <p class="p-desc">밍크 퍼 베스트 포켓 무스탕 조끼</p>
+    </div>
+
+    <div class="product">
+        <img src="/images/item3.png">
+
+        <div class="product-title-row">
+            <div class="p-title">후드 집업</div>
+            <img src="/images/cart.png" class="cart-icon-small" onclick="addToCart('item3')">
+        </div>
+
+        <div class="p-price">125,000원</div>
+        <p class="p-desc">여자 겨울 양털 리버시블 양털 후드 집업</p>
+    </div>
+
+    <div class="product">
+        <img src="/images/item4.png">
+
+        <div class="product-title-row">
+            <div class="p-title">트위드 원피스</div>
+            <img src="/images/cart.png" class="cart-icon-small" onclick="addToCart('item4')">
+        </div>
+
+        <div class="p-price">61,500원</div>
+        <p class="p-desc">트위드 플레어 하객룩 미니 드레스</p>
+    </div>
+
+</section>
+
+
+
+<!-- ▷ 장바구니 추가 기능 -->
+<script>
+    function addToCart(itemId) {
+        fetch('/cart/add/' + itemId)
+            .then(() => alert("장바구니에 추가되었습니다!"));
+    }
+</script>
+
+</body>
+</html>

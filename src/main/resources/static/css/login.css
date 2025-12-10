@@ -1,0 +1,128 @@
+/* ============================
+   폰트
+============================ */
+@font-face {
+    font-family: 'Paperlogy';
+    font-weight: 100;
+    src: url('../fonts/Paperlogy_1Thin.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Paperlogy';
+    font-weight: 300;
+    src: url('../fonts/Paperlogy_3Light.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Paperlogy';
+    font-weight: 400;
+    src: url('../fonts/Paperlogy_4Regular.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Paperlogy';
+    font-weight: 500;
+    src: url('../fonts/Paperlogy_5Medium.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Paperlogy';
+    font-weight: 600;
+    src: url('../fonts/Paperlogy_6SemiBold.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Paperlogy';
+    font-weight: 700;
+    src: url('../fonts/Paperlogy_7Bold.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Paperlogy';
+    font-weight: 800;
+    src: url('../fonts/Paperlogy_8ExtraBold.ttf') format('truetype');
+}
+
+/* 전체 배경 */
+body {
+    margin: 0;
+    background-color: #E2EBFF; /* 연한 회색 배경 */
+    font-family: 'Paperlogy', sans-serif;
+}
+
+/* 로그인 박스 */
+.login-container {
+    width: 350px;
+    margin: 80px auto;
+    padding: 40px 30px;
+    background-color: #E2EBFF; /* 연한 하늘색 */
+    border-radius: 6px;
+    text-align: center;
+}
+
+/* 로고 이미지 */
+.login-logo {
+    width: 55px;
+    margin-bottom: 5px;
+}
+
+/* The Space 글자 */
+.login-title {
+    font-size: 22px;
+    font-weight: 700;
+    color: #1d3d88;
+    margin-bottom: 18px;
+}
+
+/* 입력창 공통 스타일 */
+.input-box {
+    width: 100%;
+    padding: 12px 14px;
+    margin-bottom: 18px;
+    border-radius: 10px;
+    border: none;
+    background-color: white;
+    font-size: 14px;
+    box-sizing: border-box;
+    outline: none;
+}
+
+/* 로그인 버튼 */
+.login-btn {
+    width: 100%;
+    padding: 12px 0;
+    background-color: #7EA6FF; /* 버튼 파란색 */
+    color: white;
+    font-weight: 700;
+    border: none;
+    border-radius: 8px;
+    margin-top: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-top: 20px;
+}
+
+/* 회원가입 버튼 */
+.signup-btn {
+    display: block;
+    width: 100%;
+    padding: 10px 0;
+    margin-top: 12px;
+
+    border: 2px solid #7EA6FF;
+    background-color: white;
+    color: #1d3d88;
+    font-weight: 700;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+/* 버튼 hover 효과 */
+.login-btn:hover {
+    background-color: #6c92e6;
+}
+
+.signup-btn:hover {
+    background-color: #f0f5ff;
+}
